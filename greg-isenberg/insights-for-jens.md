@@ -56,6 +56,11 @@ on its own, and name the extensions only where the fit is specific.
 
 ## By episode
 
+### 2026-11-30 · [Open Source + AI is Creating Millionaires (Elie, Inbox Zero)](2026-11-30-open-source-ai-millionaires-elie-inbox-zero.md)
+- ExtCharge is the only product in Elie's "yes" case: developer buyers, an incumbent with a non-public server, already drop-in compatible with the open `ExtPay.js` client. AGPL server + hosted version = his model. Same bet continued under the bet rules, not a new one; payment-server security is the price.
+- The episode's stars came from large followings (Kevin Rose, Elie's 13k-star repo). Without one, Show HN / GitHub trending / Reddit are one-shot lotteries.
+- Extensions, agent harness (otto: public, 0 stars), Launch Kit, e-invoice: the "no" case — niche buyers who ignore code, or no closed leader to undercut.
+
 ### 2026-10-29 · [SaaS is dead?](2026-10-29-saas-is-dead-free-tool-upsell-intelligence.md)
 - The calculator sites are free tools, the extensions free tools with a paywall — but the paid part is more of the same tool. Greg's model sells a different kind of value (work done). Untested, and it skips the real constraint: arrivals at the register.
 - "Pay with data" breaks the privacy promise of in-browser extensions.
